@@ -10,13 +10,16 @@ http://testgroup.anysha.re
 These are currently unprotected and open to the public for testing purposes, but will require an API key to access once we're ready to go live.
 
 #### List all communities
-http://anysha.re/api/v1/groups
+http://testgroup.anysha.re/api/v1/groups
 
 #### List details of a specific community
-http://anysha.re/api/v1/groups/113
+http://testgroup.anysha.re/api/v1/groups/113
 
 #### List entries in a specific community
-http://anysha.re/api/v1/groups/113/entries
+http://testgroup.anysha.re/api/v1/groups/113/entries
 
 #### List all entries on the site
-http://anysha.re/api/v1/entries
+http://testgroup.anysha.re/api/v1/entries
+
+#### List members of a community
+http://testgroup.anysha.re/api/v1/groups/137/members
