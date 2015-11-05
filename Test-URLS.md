@@ -1,0 +1,19 @@
+## Pages
+
+#### Non-WL Homepage
+http://anysha.re
+
+#### Test Community
+http://testgroup.anysha.re
+
+## API
+These are currently unprotected and open to the public for testing purposes, but will require an API key to access once we're ready to go live.
+
+#### List all communities
+http://anysha.re/api/v1/groups
+
+#### List details of a community
+http://anysha.re/api/v1/groups/113
+
+#### List entries in a community
+http://anysha.re/api/v1/groups/113/entries
