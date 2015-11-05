@@ -12,8 +12,11 @@ These are currently unprotected and open to the public for testing purposes, but
 #### List all communities
 http://anysha.re/api/v1/groups
 
-#### List details of a community
+#### List details of a specific community
 http://anysha.re/api/v1/groups/113
 
-#### List entries in a community
+#### List entries in a specific community
 http://anysha.re/api/v1/groups/113/entries
+
+#### List all entries on the site
+http://anysha.re/api/v1/entries
