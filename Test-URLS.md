@@ -11,6 +11,7 @@ These are currently unprotected and open to the public for testing purposes, but
 
 #### List all communities
 - http://testgroup.anysha.re/api/v1/groups
+- http://testgroup.anysha.re/api/v1/groups?page=2
 
 #### List details of a specific community
 - http://testgroup.anysha.re/api/v1/groups/113
