@@ -23,3 +23,6 @@ http://testgroup.anysha.re/api/v1/entries
 
 #### List members of a community
 http://testgroup.anysha.re/api/v1/groups/137/members
+
+#### List all members on the site
+http://anysha.re/api/v1/members
