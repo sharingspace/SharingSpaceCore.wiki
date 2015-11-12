@@ -1,16 +1,12 @@
 ## Pages
 
-#### English Non-WL Homepage
-http://anysha.re
+#### Non-WL Homepage
+- English: http://anysha.re
+- French: http://anysha.re/fr
 
 #### English Test Community
-http://testgroup.anysha.re
-
-#### French Non-WL Homepage
-http://testgroup.anysha.re/fr
-
-#### French Test Community
-http://testgroup.anysha.re/fr
+- English: http://testgroup.anysha.re
+- French: http://testgroup.anysha.re/fr
 
 ## API
 These are currently unprotected and open to the public for testing purposes, but will require an API key to access once we're ready to go live.
