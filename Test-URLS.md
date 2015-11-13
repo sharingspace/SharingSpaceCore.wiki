@@ -3,6 +3,7 @@
 #### Non-WL Homepage
 - English: http://anysha.re
 - French: http://anysha.re/fr
+- Spanish: http://anysha.re/es
 
 #### Test Community
 - English: http://testgroup.anysha.re
