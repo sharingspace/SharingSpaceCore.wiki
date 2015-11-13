@@ -26,8 +26,11 @@
 - Spanish: http://camp-pirainia.anysha.re/es
 
 #### Expired Community
-- http://expired.anysha.re/es (This should redirect, but it at least displays the right template for now)
+This should redirect, but it at least displays the right template for now.
 
+- English: http://expired.anysha.re
+- French: http://expired.anysha.re/fr
+- Spanish: http://expired.anysha.re/es
 
 ## API
 These are currently unprotected and open to the public for testing purposes, but will require an API key to access once we're ready to go live.
