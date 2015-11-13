@@ -12,8 +12,8 @@
 
 #### NYC Pets Community
 - English: http://nycpets.anysha.re
-- French: http://nycpet.anysha.re/fr
-- Spanish: http://nycpet.anysha.re/es
+- French: http://nycpets.anysha.re/fr
+- Spanish: http://nycpets.anysha.re/es
 
 #### Arcosanti Community
 - English: http://arcosanti.anysha.re
