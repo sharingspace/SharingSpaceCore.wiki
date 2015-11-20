@@ -78,7 +78,7 @@ Once you have created a SSH key, specify the key's path in the authorize propert
 
 #### 7) Homestead.yml
 
-Below is a sample `Homestead.yml` file. You will want to change the path in the `folders` section and the `sites` section to point to the Mass Mosaic files on your local machine. 
+Below is a sample `Homestead.yml` file. You will want to change the path in the `folders` section and the `sites` section to point to the AnyShare files on your local machine. 
 
 ```
 ---
