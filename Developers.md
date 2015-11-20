@@ -13,7 +13,7 @@ Your configuration files for your development version are located in the `app/co
 #### 1) Clone the Repository
 
 ```
-git clone https://github.com/snipe/massmosaic your-folder
+git clone https://github.com/snipe/massmosaic-L5 your-folder
 ```
 
 #### 2) Install the Dependencies via Composer
@@ -83,7 +83,7 @@ Below is a sample `Homestead.yml` file. You will want to change the path in the 
 ```
 ---
 ---
-ip: "192.168.10.10"
+ip: "192.168.10.11"
 memory: 2048
 cpus: 1
 provider: virtualbox
@@ -102,7 +102,7 @@ sites:
       to: /var/www/html/public
 
 databases:
-    - mmdev
+    - homestead
 
 variables:
     - key: APP_ENV
@@ -139,7 +139,7 @@ homestead up --provision
 
 This will halt the virtual machine and run it through the provisioning configs again.
 
-#### 8) Use custom CLI Installer Command
+#### 8) SSHing in
 
 Once your Homestead image is running, ssh into the instance by running:
 
