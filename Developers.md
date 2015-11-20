@@ -21,7 +21,7 @@ git clone https://github.com/snipe/massmosaic-L5 your-folder
 ```
 cd your-folder
 curl -sS https://getcomposer.org/installer | php
-php composer.phar install
+php composer.phar installhomestead init
 ```
 
 #### 3) Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](https://www.vagrantup.com/downloads)
@@ -94,7 +94,7 @@ keys:
     - ~/.ssh/homestead
 
 folders:
-    - map: ~/Sites/massmosaic/laravel/massmosaic
+    - map: ~/Sites/massmosaic/laravel/massmosaic-L5
       to: /var/www/html
 
 sites:
@@ -188,8 +188,8 @@ To set up PhpMyAdmin to be able to easily view your database, use the info here 
 
 #### About Folder Syncing with Homestead
 
-You can make changes to the files in `your-folder` normally. Vagrant automatically syncs those files to a directory within the VM's system, so you can edit files in `your-folder` with your normal text editor, check them into git, etc - and when you reload your host at https://massmosaic.app, the changes will show up there.
+You can make changes to the files in `your-folder` normally. Vagrant automatically syncs those files to a directory within the VM's system, so you can edit files in `your-folder` with your normal text editor, check them into git, etc - and when you reload your host at https://anyshare.app, the changes will show up there.
 
-So basically, if your Mass Mosaic files are at `/Users/agianotto/Sites/massmosaic`, you keep editing those files, nothing changes. Think of Vagrant as just the web server wrapper that handles all of the database, SSL and PHP stuff for you.
+So basically, if your AnyShare files are at `/Users/agianotto/Sites/anyshare`, you keep editing those files, nothing changes. Think of Vagrant as just the web server wrapper that handles all of the database, SSL and PHP stuff for you.
 
 This may seem a little confusing if you're not used to Vagrant/Homestead, but you'll get used to it. Once you've started your Homestead instance, the only time you really need to do anything with it is if you need to run database migrations, since the MySQL you're using for the app lives within the Homestead instance. Since the other files (like vendors, etc) are all shared, you can run your composer updates from `your-folder` without sshing into the Vagrant box, just by using your command line terminal for your computer.
