@@ -172,8 +172,8 @@ sudo vi /etc/hosts
 and add the following lines:
 
 ```
-192.168.10.10 anyshare.app
-192.168.10.10 test.anyshare.app
+192.168.10.11 anyshare.app
+192.168.10.11 test.anyshare.app
 ```
 
 As you test additional sub-domains for whitelabel testing, you'll need to add those into your `/etc/hosts` so your DNS knows what to do. The IP address should remain the same.
@@ -182,7 +182,7 @@ As you test additional sub-domains for whitelabel testing, you'll need to add th
 
 The preferred way to connect to your database is using a dedicated application like Sequel Pro (OS X), HeidiSQL (Windows), and MySQL Workbench (Cross Platform).
 
-Connect using SSH tunnel (with IP address `192.168.10.10`), username `homestead`, password `secret` and SSH key you used in your `Homestead.yml` file. 
+Connect using SSH tunnel (with IP address `192.168.10.11`), username `homestead`, password `secret` and SSH key you used in your `Homestead.yml` file. 
 
 To set up PhpMyAdmin to be able to easily view your database, use the info here at [this article on StackOverflow](http://stackoverflow.com/questions/23788096/how-to-setup-phpmyadmin-on-a-laravel-homestead-box). Basically, you're just going to download PhpMyAdmin and set up a new `sites` entry for it in your `Homestead.yml`, then re-run `homestead up --provision`.
 
