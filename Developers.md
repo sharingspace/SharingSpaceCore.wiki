@@ -21,7 +21,8 @@ git clone https://github.com/snipe/massmosaic-L5 your-folder
 ```
 cd your-folder
 curl -sS https://getcomposer.org/installer | php
-php composer.phar installhomestead init
+php composer.par install
+homestead init
 ```
 
 #### 3) Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](https://www.vagrantup.com/downloads)
