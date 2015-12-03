@@ -21,7 +21,7 @@ git clone https://github.com/snipe/massmosaic-L5 your-folder
 ```
 cd your-folder
 curl -sS https://getcomposer.org/installer | php
-php composer.par install
+php composer.phar install
 homestead init
 ```
 
