@@ -16,4 +16,4 @@ Alternatively if you want them all in one file, you can run:
 
 To run code coverage tests (which will totally bum you out so I don't recommend it), you must have xdebug installed and configured for your PHP cli, and then run:
 
-    ./vendor/bin/codecept run --coverage --coverage-xml --coverage-htmll
+    ./vendor/bin/codecept run --coverage --coverage-xml --coverage-html
