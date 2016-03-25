@@ -6,4 +6,5 @@ will list the members in a hub.
 
 #### Add Want/Have
 `/want <qty> <example text> in:<hub subdomain>`
+
 `/have <qty> <example text> in:<hub subdomain>`
