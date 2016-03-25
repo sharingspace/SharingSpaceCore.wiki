@@ -1,5 +1,15 @@
 ## Pages
 
+#### Open
+- https://nycpets.anyshare-dev.com
+
+#### Closed
+- https://testhub.anyshare-dev.com/
+
+#### Secret
+- https://arcosanti.anyshare-dev.com
+
+
 #### Non-WL Homepage
 - English: http://anyshare-dev.com
 - French: http://anyshare-dev.com/fr
