@@ -25,11 +25,6 @@
 - French: http://arcosanti.anyshare-dev.com/fr
 - Spanish: http://arcosanti.anyshare-dev.com/es
 
-#### Camp Pirainia Pets Community
-- English: http://camp-pirainia.anyshare-dev.com
-- French: http://camp-pirainia.anyshare-dev.com/fr
-- Spanish: http://camp-pirainia.anyshare-dev.com/es
-
 #### Expired Community
 This should redirect, but it at least displays the right template for now.
 
