@@ -8,3 +8,12 @@ will list the members in a hub.
 `/want <qty> <example text> in:<hub subdomain>`
 
 `/have <qty> <example text> in:<hub subdomain>`
+
+The `<qty>` is optional, and if it's missing, it will default to one.
+
+`/have <example text> in:<hub subdomain>`
+
+is the same as 
+
+`/have 1 <example text> in:<hub subdomain>`
+
