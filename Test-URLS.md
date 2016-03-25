@@ -1,12 +1,17 @@
 ## Pages
 
 #### Open
+Open hubs can be viewed and posted in by anyone.
+
 - https://nycpets.anyshare-dev.com
 
 #### Closed
+Closed hubs are open to viewing, but you can only post if you've joined it.
+
 - https://testhub.anyshare-dev.com/
 
 #### Secret
+Secret hubs cannot be seen unless you are a member.
 - https://arcosanti.anyshare-dev.com
 
 
