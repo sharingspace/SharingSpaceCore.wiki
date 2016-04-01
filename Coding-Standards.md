@@ -1,6 +1,4 @@
-We use docblocks and PSR-2 coding standards wherever possible.
-
-https://phpdoc.org/docs/latest/index.html
+We use [PHPDocumentor-style docblocks](https://phpdoc.org/docs/latest/index.html) and PSR-2 coding standards wherever possible. 
 
 To check for compliance, you can use  [PHP Code Sniffer](https://github.com/squizlabs/PHP_CodeSniffer) by Squiz.
 
