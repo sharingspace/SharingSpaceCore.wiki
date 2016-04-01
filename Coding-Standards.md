@@ -2,6 +2,7 @@ We use docblocks and PSR-2 coding standards wherever possible.
 
 https://phpdoc.org/docs/latest/index.html
 
+To check for compliance, you can use  [PHP Code Sniffer](https://github.com/squizlabs/PHP_CodeSniffer) by Squiz.
 
 To set PSR-2 as the default coding standard, use:
 
