@@ -1,4 +1,4 @@
-### Developers - Getting Started
+### Getting Started
 
 __Changes should be submitted via Pull Request only__.
 
