@@ -1,3 +1,8 @@
+We use docblocks and PSR-2 coding standards wherever possible.
+
+https://phpdoc.org/docs/latest/index.html
+
+
 To set PSR-2 as the default coding standard, use:
 
 ```
@@ -11,4 +16,3 @@ If you want to use `phpcbf` to automatically fix issues with coding standards, u
 phpcbf app/Http --no-patch
 phpcbf app/Models --no-patch
 ```
-
