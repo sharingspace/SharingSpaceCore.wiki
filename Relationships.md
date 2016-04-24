@@ -1,5 +1,5 @@
 ### Users:
-- belongsToMany communities
+- belongsToMany `communities`
 - hasMany `subscriptions`
 - hasMany `social`
 - hasMany `entries`
