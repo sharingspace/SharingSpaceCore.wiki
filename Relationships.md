@@ -1,3 +1,5 @@
+When establishing model relationships, you should generally be able to describe the relationships out loud and have them make sense to you. 
+
 ### Users:
 - belongsToMany `communities`
 - hasMany `subscriptions`
