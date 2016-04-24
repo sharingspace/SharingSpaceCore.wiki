@@ -9,7 +9,7 @@ When establishing model relationships, you should generally be able to describe 
 ### Communities:
 - hasOne `owner` 
 - belongsToMany `entries`
-- belongsToMany `members` <-- I think this is wrong in the code?
+- belongsToMany `members` (this seems weird but is actually right)
 - hasOne `subscription`
 - belongsToMany `exchangeTypes`
 
