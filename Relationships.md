@@ -27,3 +27,7 @@ When establishing model relationships, you should generally be able to describe 
 ### ExchangeTypes:
 - belongsToMany `entries`
 - belongsToMany `communities`
+
+### CommunitySubscriptions:
+- belongsTo `user`
+- hasOne `community`
