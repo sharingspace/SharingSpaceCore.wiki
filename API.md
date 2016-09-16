@@ -37,4 +37,5 @@ List Members:
 Show member ID 2:
 - https://arcosanti.anyshare-dev.com/api/v1/members/2
 
-
+### TODO:
+I'm not sure that I'm actually checking that the user whose API key is being used is actually a member of that community. We'll need to fix that at some point, as it exposes potentially closed group data out to any user with an API key.
