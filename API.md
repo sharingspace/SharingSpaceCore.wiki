@@ -27,7 +27,8 @@ curl --header "X-Authorization: 568b1bf69a266615e67d00c58ba375f541eb89ed" https:
 
 List all entries:
 - https://arcosanti.anyshare-dev.com/api/v1/entries
-
+- https://arcosanti.anyshare-dev.com/api/v1/entries?per_page=50
+- https://arcosanti.anyshare-dev.com/api/v1/entries?per_page=5&page=2
 Show entry ID 20037:
 - https://arcosanti.anyshare-dev.com/api/v1/entries/20037
 
