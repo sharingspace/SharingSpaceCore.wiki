@@ -29,11 +29,14 @@ List all entries:
 - https://arcosanti.anyshare-dev.com/api/v1/entries
 - https://arcosanti.anyshare-dev.com/api/v1/entries?per_page=50
 - https://arcosanti.anyshare-dev.com/api/v1/entries?per_page=5&page=2
+
 Show entry ID 20037:
 - https://arcosanti.anyshare-dev.com/api/v1/entries/20037
 
 List Members:
 - https://arcosanti.anyshare-dev.com/api/v1/members
+- https://arcosanti.anyshare-dev.com/api/v1/members?per_page=5
+- https://arcosanti.anyshare-dev.com/api/v1/members?per_page=5&page=2
 
 Show member ID 2:
 - https://arcosanti.anyshare-dev.com/api/v1/members/2
