@@ -1,16 +1,24 @@
-### DEV API KEYS
+### API KEYS
 
 snipe@snipe.net:
-- 568b1bf69a266615e67d00c58ba375f541eb89ed
+- Dev: 568b1bf69a266615e67d00c58ba375f541eb89ed
+- Prod: 5a838be85fd3877bca6571a0c92536fea45971c0
 
 eric@massmosaic.com:
-- 8499e34988abaa6041ff9fd40a7fbb47e1611190
+- Dev: 8499e34988abaa6041ff9fd40a7fbb47e1611190
+- Prod: 5bb7de548785c6863602b1947d594385ed6d4a88
 
 dslinnard@gmail.com:
-- 70856dac1a6a2c78a7e05e2dcb92ebebf0aa0420
+- Dev: 70856dac1a6a2c78a7e05e2dcb92ebebf0aa0420
+- Prod: 97481524855df654062b26bfcb5a12bd4212f524
 
 rayschwartz@vassar.edu
-- 6d95d756334fa865c2849ceae388e75cc13274af
+- Dev: 6d95d756334fa865c2849ceae388e75cc13274af
+- Prod: 
+
+rob@anysha.re
+- Dev:
+- Prod: ca5e0d440819c15ac47551e5d2daf7d823454d55
 
 ### IMPORTANT:
 
