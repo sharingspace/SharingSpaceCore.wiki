@@ -1,4 +1,6 @@
-Although it requires some server-side setup in order for it to work properly, we now have slash commands enabled to allow you to view the members in a hub, and add a new want or have from slack.
+Although it requires some server-side setup in order for it to work properly, we now have slash commands enabled to allow you to view the members in a hub, and add a new want or have from slack. 
+
+NOTE: These are different than the Slack settings that a hub admin can edit. That relates just to a Slack webhook that can post to a particular slack channel when a new item is created.
 
 #### List Members
 `/members <hub subdomain>`
@@ -34,5 +36,5 @@ In your Slack team's integrations section, go to Browse Apps > Custom Integratio
 | Command  | URL  |
 |---|---|
 | `/want`  |  `https://anyshare-dev.com/api/v1/slack/entry/want` |
-| `/have`  |  `https://anyshare-dev.com/api/v1/slack/members` |
+| `/have`  |  `https://anyshare-dev.com/api/v1/slack/have` |
 | `/members` | `https://anyshare-dev.com/api/v1/slack/members`|
