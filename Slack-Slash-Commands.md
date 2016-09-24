@@ -38,3 +38,5 @@ In your Slack team's integrations section, go to Browse Apps > Custom Integratio
 | `/want`  |  `https://anyshare-dev.com/api/v1/slack/entry/want` |
 | `/have`  |  `https://anyshare-dev.com/api/v1/slack/have` |
 | `/members` | `https://anyshare-dev.com/api/v1/slack/members`|
+
+(These urls should be changed for production, obviously.)
