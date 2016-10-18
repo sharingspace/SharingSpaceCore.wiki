@@ -32,12 +32,20 @@ This slack username field is stored on the `community_users` pivot table, becaus
 
 In your Slack team's integrations section, go to Browse Apps > Custom Integrations > Slash Commands and create THREE new slash commands: one for `/want`, one for `/have` and one for `/members`.
 
+### Staging
+
 | Command  | URL  |
 |---|---|
 | `/want`  |  `https://anyshare-dev.com/api/v1/slack/entry/want` |
 | `/have`  |  `https://anyshare-dev.com/api/v1/slack/entry/have` |
 | `/members` | `https://anyshare-dev.com/api/v1/slack/members`|
 
-(These urls should be changed for production, obviously.)
+### Production
+
+| Command  | URL  |
+|---|---|
+| `/want`  |  `https://anysha.re/api/v1/slack/entry/want` |
+| `/have`  |  `https://anysha.re/api/v1/slack/entry/have` |
+| `/members` | `https://anysha.re/api/v1/slack/members`|
 
 Users will need to grab the tokens Slack creates for each of the slash commands and enter them into the Advanced Hub Settings.
