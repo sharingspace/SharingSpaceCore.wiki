@@ -25,7 +25,7 @@ php composer.phar install
 homestead init
 ```
 
-#### 3) Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](https://www.vagrantup.com/downloads)
+#### 3) Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](https://www.vagrantup.com/downloads.html)
 
 #### 4) Adding The Vagrant Box
 
