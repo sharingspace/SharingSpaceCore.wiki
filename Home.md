@@ -1,1 +1,1 @@
-This is the new imagining of Mass Mosaic (codename AnySha.re) as a pure white label solution.
+This is the new imagining of Mass Mosaic (codename AnyShare) as a pure white label solution.
