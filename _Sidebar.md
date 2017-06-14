@@ -1,30 +1,20 @@
 # Overview
-[[Quick start]]
+[[Introduction]]
 
-[[Browser benefits]]
+[[Coding Standards]]
 
-[[Features]]
+[[Relationships]]
 
-[[Examples]]
+# Setup
+[[Mac]]
 
-# Test design
-[[Interfaces]]
+[[Windows]]
 
-[[XML specification]]
+[[Ubuntu]]
 
-[[Test_create tool]]
+# Topics
+[[API]]
 
-[[Pooling tests]]
+[[Unit and Acceptance Testing]]
 
-# Running a test
-[[Local test]]
-
-[[Remote test]]
-
-[[Sample rate]]
-
-# Other
-
-[[Analysis and diagnostics]]
-
-[[Troubleshooting]]
+[[Slack Slash Commands
