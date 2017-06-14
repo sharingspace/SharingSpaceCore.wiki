@@ -6,11 +6,13 @@
 [[Relationships]]
 
 # Setup
-[[Mac]]
+[[Getting Started]]
 
-[[Windows]]
+[[Mac Setup]]
 
-[[Ubuntu]]
+[[Windows Setup]]
+
+[[Ubuntu Setup]]
 
 # Topics
 [[API]]
