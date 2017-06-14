@@ -17,4 +17,4 @@
 
 [[Unit and Acceptance Testing]]
 
-[[Slack Slash Commands
+[[Slack Slash Commands]]
