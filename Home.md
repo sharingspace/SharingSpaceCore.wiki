@@ -1,1 +1,0 @@
-This is the new imagining of Mass Mosaic (codename AnyShare) as a pure white label solution.
