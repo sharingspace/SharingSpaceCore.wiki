@@ -293,62 +293,7 @@ npm config set prefix /usr/local
 ```
 [Ref] (http://blog.webbb.be/command-not-found-node-npm/)
 
-
-
-
-
-
-
-
-#### Using Homestead
-
-To bring your homestead box up, simply type:
-
-```
-homestead up
-```
-
-If you make changes to the `Homestead.yml` file that you need to apply to your Homestead box, type:
-
-```
-homestead halt
-homestead up --provision
-```
-
-This will halt the virtual machine and run it through the provisioning configs again.
-
-#### 8) SSHing in
-
-Once your Homestead image is running, ssh into the instance by running:
-
-```
-homestead ssh
-```
-
-#### 9) Kickstarting the App
-
-First, run:
-
-```
-composer install
-```
-
-to install the dependencies.
-
-When composer first runs, it will copy `.env.example` over to `.env`. Open this `.env` file and fill out the configuration details.
-
-Then run:
-
-```
-php artisan migrate
-```
-
-to set up the database tables.
-
-
-#### 10) Fix permissions
-
-You'll need to make sure that the app/storage directory is writable by your webserver, since caches and log files get written there. You should use the minimum permissions available for writing, based on how you've got your webserver configured.
+Note: You'll need to make sure that the app/storage directory is writable by your webserver, since caches and log files get written there. You should use the minimum permissions available for writing, based on how you've got your webserver configured.
 
 ```
 chmod -R 755 app/storage
