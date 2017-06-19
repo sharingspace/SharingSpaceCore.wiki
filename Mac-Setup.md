@@ -1,17 +1,21 @@
-#### 1) Clone the Repository
+### 1) Clone the Repository
 
 ```
 git clone https://github.com/snipe/massmosaic-L5 your-folder
 ```
 
-#### 2) Install the Dependencies via Composer
-
+### 2) Download and Install
+#### a) Composer
+From anywhere in a terminal window type:
 ```
 cd your-folder
-curl -sS https://getcomposer.org/installer | php
-php composer.phar install
-homestead init
+curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 ```
+This will install it and also move it into the bin folder where it will be global. For more details see [here](https://scotch.io/tutorials/get-vagrant-up-and-running-in-no-time)
+
+#### b) Composer
+
+
 
 #### 3) Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](https://www.vagrantup.com/downloads.html)
 
