@@ -1,10 +1,4 @@
-### 1) Clone the Repository
-
-```
-git clone https://github.com/snipe/massmosaic-L5 your-folder
-```
-
-### 2) Download and Install
+### 1) Download and Install
 #### a) Composer
 From anywhere in a terminal window type:
 ```
@@ -13,107 +7,298 @@ curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/loca
 ```
 This will install it and also move it into the bin folder where it will be global. For more details see [here](https://scotch.io/tutorials/get-vagrant-up-and-running-in-no-time)
 
-#### b) Composer
+#### b) [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
 
+#### c) [Vagrant](https://www.vagrantup.com/downloads.html)
 
-
-#### 3) Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](https://www.vagrantup.com/downloads.html)
-
-#### 4) Adding The Vagrant Box
-
+#### d) Homestead Vagrant Box
 Once VirtualBox and Vagrant have been installed, you should add the laravel/homestead box to your Vagrant installation using the following command in your terminal. It will take a few minutes to download the box, depending on your Internet connection speed:
-
 ```
 vagrant box add laravel/homestead
+```
+Note: if this command doesn’t work, try:
+```
+vagrant box add --insecure -c laravel/homestead --force
 ```
 
 If `add lavaral/homestead` fails you cannot rerun the command until you delete all in `Users\<username>\.vagrant.d\tmp\*`.
 
-If this fails, you may have an older version of vagrant that requires the url of the box. The following should work:
+#### e) Homestead
+
+You may install Homestead by simply cloning the repository. Consider cloning the repository into a Homestead folder within your "home" directory, as the Homestead box will serve as the host to all of your Laravel projects:
 
 ```
-vagrant box add laravel/homestead https://atlas.hashicorp.com/laravel/boxes/homestead
+cd ~
+git clone https://github.com/laravel/homestead.git .homestead
+```
+Note: This will clone homestead into a hidden folder called .homestead in your user root folder. 
+
+Make sure you have the latest [stable release] (https://github.com/laravel/homestead/releases):
+```
+git checkout v5.3.2
 ```
 
-#### 5) Installing Homestead
+### 2) Create Homestead.yaml File
+Once you have cloned the Homestead repository, run the bash init.sh command from inside the .homestead folder to create the Homestead.yaml configuration file. The Homestead.yaml file is used for configuring your Homestead Vagrant box and can be found within the .homestead folder:
+```
+cd .homestead
+bash init.sh 
+```
+On success you should get the message “Homestead initialized!”
 
-Once the box has been added to your Vagrant installation, you are ready to install the Homestead CLI tool using the Composer global command:
+### 3) Set Your SSH Key
+
+On your Mac you can check if you already have an ssh key by looking inside the ~/.ssh folder and if you see files named in a similar fashion to xyz.pub and xyz, eg. github_rsa.pub and github_rsa then you already have SSH keys.
+
+If you don't have an SSH key you can create an SSH key pair using the following command:
+```
+ssh-keygen -f ~/.ssh/homestead 
+```
+ 
+This will create a private and public key called homestead and homestead.pub. If you already have a SSH key but want to create another one, that’s just fine. 
+
+### 4) Configuring Homestead
+
+Homestead configuration is done via the homestead.yaml file, located within the .homestead folder. Edit this file so that the contents match the following. Note, the name in authorize section and the keys section should match the names of the SSH keys you are using.
 
 ```
-composer global require "laravel/homestead=~2.0"
-```
-
-Make sure to place the ~/.composer/vendor/bin directory in your PATH so the homestead executable is found when you run the homestead command in your terminal.
-
-Once you have installed the Homestead CLI tool, run the `init` command to create the `Homestead.yaml` configuration file:
-
-```
-homestead init
-```
-
-The `Homestead.yaml` file will be placed in the ~/.homestead directory. If you're using a Mac or Linux system, you may edit `Homestead.yaml` file by running the homestead edit command in your terminal:
-
-```
-homestead edit
-```
-
-#### 6) Set Your SSH Key
-
-Next, you should edit the `Homestead.yaml` file. In this file, you can configure the path to your public SSH key, as well as the folders you wish to be shared between your main machine and the Homestead virtual machine.
-
-Don't have an SSH key? On Mac and Linux, you can generally create an SSH key pair using the following command:
-
-```
-ssh-keygen -f ~/.ssh/homestead -C "homestead"
-```
-
-Once you have created a SSH key, specify the key's path in the authorize property of your `Homestead.yaml` file.
-
-#### 7) Homestead.yml
-
-Below is a sample `Homestead.yml` file. You will want to change the path in the `folders` section and the `sites` section to point to the AnyShare files on your local machine. 
-
-```
----
----
-ip: "192.168.10.11"
+ip: "192.168.10.10"
 memory: 2048
 cpus: 1
 provider: virtualbox
-
+ 
+# public SSH key
 authorize: ~/.ssh/homestead.pub
-
+ 
+# private SSH key
 keys:
     - ~/.ssh/homestead
-
+ 
+# folders you wish to be shared between your main machine and the Homestead virtual machine
 folders:
-    - map: ~/Sites/massmosaic/laravel/massmosaic-L5
-      to: /var/www/html
-
+    - map: ~/sites/anyshare.dev
+      to: /home/vagrant/Code
+ 
 sites:
-    - map: '~^(?<project>.+)\.anyshare.app$'
-      to: /var/www/html/public
-
+	- map: 'anyshare.app'
+  	to: /home/vagrant/Code/public
+	- map: 'openshare.anyshare.app'
+  	to: /home/vagrant/Code/public
+	- map: 'closedshare.anyshare.app'
+  	to: /home/vagrant/Code/public
+ 
 databases:
     - homestead
-
+ 
 variables:
     - key: APP_ENV
-      value: local
-
-# blackfire:
-#     - id: foo
-#       token: bar
-#       client-id: foo
-#       client-token: bar
-
-# ports:
-#     - send: 93000
-#       to: 9300
-#     - send: 7777
-#       to: 777
-#       protocol: udp
+      value: local 
 ```
+
+### 5) Editing Hosts file
+You must add the "domains" for your sites to the hosts file on your machine. The hosts file will redirect requests for your Homestead sites into your Homestead machine. This file is located at /etc/hosts. In the command line on your host machine:
+
+```
+sudo vi /etc/hosts
+```
+and add the following lines:
+
+```
+192.168.10.10  anyshare.app
+192.168.10.10  testshare.anyshare.app
+```
+The first of these domains will be for the corporate site and the second one for a test Sharing Network. 
+Note: The ip address used here should match that of the one set in your Homestead.yaml file.
+Note: Changes to this file probably need you to restart Apache: sudo /usr/sbin/apachectl restart
+
+As you test additional sub-domains for Sharing Network testing, you'll need to add those into your `/etc/hosts` so your DNS knows what to do. The IP address should remain the same.
+
+
+### 6) Clone the AnyShare Repository
+From a terminal window cd into your user folder (cd ~) create a sites folder (mkdir sites) and from within the sites folder that run: 
+```
+git clone https://github.com/snipe/massmosaic-L5 anyshare.dev
+```
+Note: The destination folder (and path), anyshare.dev, must match the folders entry in your Homestead.yaml file, ie. folders:
+    - map: ~/sites/anyshare.dev
+      to: /home/vagrant/Code
+
+### 7) Update .env File
+Within anyshare.dev copy .env.example over to .env and fill out the configuration details as follows:
+``` 
+APP_ENV=local
+APP_DEBUG=true
+APP_KEY=6SQE8Ux3CGJnQ0U4pugTAtTlRMwThLzl
+APP_DOMAIN=anyshare.app
+APP_COOKIE_DOMAIN=.anyshare.app
+APP_URL=https://anyshare.app
+APP_TIMEZONE=US/Eastern
+APP_LOCALE=en
+ 
+DB_HOST=192.168.10.10
+DB_DATABASE=homestead
+DB_USERNAME=homestead
+DB_PASSWORD=secret
+ 
+CACHE_DRIVER=file
+SESSION_DRIVER=file
+QUEUE_DRIVER=sync
+ 
+MAIL_DRIVER=smtp
+MAIL_HOST=smtp.mandrillapp.com
+MAIL_PORT=587
+MAIL_USERNAME=snipe@snipe.net
+MAIL_PASSWORD=MSRob1PfVCR63L3YAlHlYw
+MAIL_ENCRYPTION=tls
+ 
+CDN_HTTPS=https://anyshare.app/assets
+CDN_HTTP=https://anyshare.app/assets
+CDN_DEFAULT=https://anyshare.app/assets
+ 
+CLOUDFLARE_EMAIL=null
+CLOUDFLARE_SECRET=null
+ 
+GITHUB_CLIENT=6c0bfbad291782fb5416
+GITHUB_SECRET=271c25cc2af8fc977d7a17cf58e0afba96d6024a
+GITHUB_REDIRECT=https://anyshare.app/auth/github/callback
+ 
+FACEBOOK_CLIENT=1226344944053146
+FACEBOOK_SECRET=80014f9c4ab0fb4736657fb543b53f96
+FACEBOOK_REDIRECT=https://anyshare.app/auth/facebook/callback
+ 
+GOOGLE_CLIENT=null
+GOOGLE_SECRET=null
+GOOGLE_REDIRECT=null
+ 
+TWITTER_CLIENT=null
+TWITTER_SECRET=null
+TWITTER_REDIRECT=null
+GOOGLE_MAPS_API_KEY=null
+ 
+STRIPE_SECRET=sk_test_3z65lD7e7u8gmifXdprq54YD
+STRIPE_KEY=pk_test_TVE0hOGlAHi679PKRgU3R3wi
+ 
+ROLLBAR_TOKEN=057be3cb264a49a6b2f443c198437549
+ROLLBAR_DEBUG_LVL=debug
+ 
+AWS_ACCESS_KEY_ID=null
+AWS_SECRET_ACCESS_KEY=null
+AWS_REGION=null
+ 
+SLACK_MEMBERS_TOKEN=YGmbz2l8aqUB9DM0Q9NIiI9Y
+SLACK_WANT_TOKEN=1a7jcoLfzocSkhvrOe9r3rQz
+SLACK_HAVE_TOKEN=LdNrtK2N0WDKTWkoHnsgXBYq
+```
+### 8) Install the Dependencies
+This will install any dependent software that your environment needs including Laravel and any other third-party software. From with the anyshare.dev folder run the command:
+```
+composer install
+```
+
+### 9) Launching The Vagrant Box
+Once you have edited the Homestead.yaml, run the vagrant up command from your Homestead directory. Vagrant will boot the virtual machine and automatically configure your shared folders and Nginx sites.
+
+To destroy the machine, you may use the vagrant destroy --force command.
+
+### 10) Accessing Homestead Globally
+Sometimes you may want to vagrant up your Homestead machine from anywhere on your filesystem. You can do this on Mac / Linux systems by adding a Bash function to your Bash profile ( ~/.bash_profile). These scripts will allow you to run any Vagrant command from anywhere on your system and will automatically point that command to your Homestead installation:
+
+```
+function anyshare() {     ( cd ~/Homestead && vagrant $* ) }
+```
+
+Make sure to tweak the ~/.homestead path in the function to the location of your actual Homestead installation. Once the function is installed, you may run commands like anyshare up, anyshare halt or anyshare ssh from anywhere on your system.
+
+Note: If you change your .env file you will have to restart vagrant:
+```
+anyshare halt anyshare up
+```
+
+If you change your Homestead.yaml file you will have to restart vagrant:
+```
+anyshare halt anyshare up -- provision
+```
+
+### 11) Create Database Tables
+To create the database tables, from within anyshare.app run:
+```
+php artisan migrate
+```
+
+To seed these tables with dummy data, from within anyshare.dev, run:
+```
+composer dump-autoload 
+php artisan db:seed
+```
+
+If you have any mySQL issues try ssh into the vagrant box and running it from there, that is:
+```
+Anyshare ssh
+cd ~/Code
+php artisan migrate
+```
+
+If you want to add yourself into the user table as a super admin run:
+```
+php artisan db:seed --class=SuperAdminSeeder
+```
+ 
+Note: If you are a new dev add yourself to this file. 
+
+If you also want to create three shares, open, closed and secret, run:
+```
+php artisan db:seed --class=OpenClosedShareSeeder
+```
+ 
+### 12) Compiling CSS Assets
+Laravel Elixir provides a clean, fluent API for defining basic Gulp tasks for your Laravel application. Elixir supports common CSS pre-processors like Sass.
+ 
+You will require Node and NPM which Laravel Homestead includes as default; however, if you aren't using Vagrant, then you can easily install the latest version of Node and NPM using simple graphical installers from their download page.
+
+You can check whether Node and NPM are installed by running:
+```
+node -v (v6.11.0 or higher)  npm -v (3.10.10 or higher)
+```
+
+Install Gulp globally (this will allow any project to use it):
+```
+npm install gulp-cli -g
+```
+
+Note: If you have previously installed Gulp globally, remove it first with npm rm --global gulp command. 
+
+Now we need to install Gulp locally for our anyshare project, so cd into anyshare.dev and run:
+```
+npm install --save-dev gulp
+```
+This will add a Gulp dependency to your package.json file.
+
+To install this dependency run the following command (Note you are not installing npm here, rather the gulp dependency which was added to the package.json file):
+```
+npm install
+```
+
+To auto compile your SASS code run:
+```
+gulp watch
+```
+
+Note: If you get any sass errors try running:
+```
+npm rebuild node-sass
+```
+Note: In the event that the gulp command is not found, there's a chance it's installed in the wrong folder. Type this in for a solution: 
+```
+npm config set prefix /usr/local
+```
+[Ref] (http://blog.webbb.be/command-not-found-node-npm/)
+
+
+
+
+
+
+
 
 #### Using Homestead
 
@@ -175,19 +360,3 @@ If you still run into a permissions error, you may need to increase the permissi
 chmod -R 775 app/storage
 ```
 
-#### 11) Update your local DNS
-
-In the command line on your host machine:
-
-```
-sudo vi /etc/hosts
-```
-
-and add the following lines:
-
-```
-192.168.10.10 anyshare.app
-192.168.10.10 test.anyshare.app
-```
-
-As you test additional sub-domains for whitelabel testing, you'll need to add those into your `/etc/hosts` so your DNS knows what to do. The IP address should remain the same.
