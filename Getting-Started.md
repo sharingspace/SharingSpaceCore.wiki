@@ -6,7 +6,7 @@ __Changes should be submitted via Pull Request only__.
 
 AnyShare uses [Homestead](http://laravel.com/docs/5.1/homestead) to make sure all developers are working on the same environment, and don't have to worry about installing PHP, MySQL, mcrypt, etc. All of that is set up for you in the Homestead vagrant box, including a self-signed SSL certificate.
 
-Your vagrant hostname will be `homestead` and the domain you'll use to view the local dev site is [https://anyshare.app](https://anyshare.app), but the Apache that comes with your Vagrant image will already be configured correctly, so you don't need to change anything.
+Your vagrant hostname will be `homestead` and the domain you'll use to view the local dev site is [https://anyshare.app (https://anyshare.app), but the Apache that comes with your Vagrant image will already be configured correctly, so you don't need to change anything.
 
 Your configuration files for your development version are located in the `app/config/homestead` directory. (Note that this is different than previous dev environments, where you used the `local` directory.)
 
@@ -14,7 +14,7 @@ Your configuration files for your development version are located in the `app/co
 
 The preferred way to connect to your database is using a dedicated application like Sequel Pro (OS X), HeidiSQL (Windows), and MySQL Workbench (Cross Platform).
 
-Connect using SSH tunnel (with IP address `192.168.10.11`), username `homestead`, password `secret` and SSH key you used in your `Homestead.yml` file. 
+Connect using SSH tunnel (with IP address `192.168.10.11`), username `homestead`, password `secret` and SSH key you used in your `Homestead.yaml` file. 
 
 To set up PhpMyAdmin to be able to easily view your database, use the info here at [this article on StackOverflow](http://stackoverflow.com/questions/23788096/how-to-setup-phpmyadmin-on-a-laravel-homestead-box). Basically, you're just going to download PhpMyAdmin and set up a new `sites` entry for it in your `Homestead.yml`, then re-run `homestead up --provision`.
 
