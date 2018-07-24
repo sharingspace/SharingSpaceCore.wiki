@@ -1,5 +1,3 @@
-Rob you can add team members to our project from here  https://github.com/anyshare/anyshare-core/settings/collaboration
-
 Clone the git repo
 
 git clone https://github.com/anyshare/anyshare-core ~/sites/anyshare.dev
