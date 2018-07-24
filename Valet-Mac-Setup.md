@@ -1,0 +1,44 @@
+Rob you can add team members to our project from here  https://github.com/anyshare/anyshare-core/settings/collaboration
+
+Clone the git repo
+
+git clone https://github.com/anyshare/anyshare-core ~/sites/anyshare.dev
+
+Installing valet
+
+Pre-requisisites for Valet are PHP 7, Home-brew and Composer
+
+
+Install Homebrew
+curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
+
+Install PHP 7
+You’ll need at lest PHP 7 and you can check by running 
+php -v
+
+brew install homebrew/php/php70
+
+Install Composer
+See https://getcomposer.org/doc/00-intro.md#globally
+
+then add composer binary to your PATH
+export PATH="$PATH:$HOME/.composer/vendor/bin" 
+ Install Valet
+composer global require laravel/valet
+valet install
+
+cd ~/sites/
+valet park
+valet secure anyshare.dev
+
+Install MySQL
+I used version 5.7. See https://dev.mysql.com/doc/refman/5.7/en/osx-installation-pkg.html for installing.
+
+
+
+More info can be found at:
+https://laravel.com/docs/5.6/valet
+https://scotch.io/tutorials/use-laravel-valet-for-a-super-quick-dev-server
+https://daylerees.com/code-smart-valet/
+
+
