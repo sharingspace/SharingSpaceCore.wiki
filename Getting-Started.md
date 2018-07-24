@@ -16,7 +16,7 @@ The preferred way to connect to your database is using a dedicated application l
 
 Connect using SSH tunnel (with IP address `192.168.10.11`), username `homestead`, password `secret` and SSH key you used in your `Homestead.yaml` file. 
 
-To set up PhpMyAdmin to be able to easily view your database, use the info here at [this article on StackOverflow](http://stackoverflow.com/questions/23788096/how-to-setup-phpmyadmin-on-a-laravel-homestead-box). Basically, you're just going to download PhpMyAdmin and set up a new `sites` entry for it in your `Homestead.yml`, then re-run `homestead up --provision`.
+To set up PhpMyAdmin to be able to easily view your database, use the info here at [this article on StackOverflow](http://stackoverflow.com/questions/23788096/how-to-setup-phpmyadmin-on-a-laravel-homestead-box). Basically, you're just going to download PhpMyAdmin and set up a new `sites` entry for it in your `Homestead.yaml`, then re-run `homestead up --provision`.
 
 #### About Folder Syncing with Homestead
 
