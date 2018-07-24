@@ -40,3 +40,19 @@ https://scotch.io/tutorials/use-laravel-valet-for-a-super-quick-dev-server
 https://daylerees.com/code-smart-valet/
 
 
+When installing, if you get "  Unable to determine linked PHP." try: 
+
+brew link php@7.1 --force --overwrite   #try this and use your php version here, then...
+brew tap homebrew/dupes
+brew tap homebrew/versions
+brew tap homebrew/homebrew-php
+brew install php71
+
+... then....
+
+brew link php@7.1 --force --overwrite copy paste this exact command, then...
+valet install
+
+
+
+
