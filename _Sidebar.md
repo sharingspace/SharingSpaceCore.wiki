@@ -10,6 +10,8 @@
 
 [[Mac Setup]]
 
+[[Valet Mac Setup]]
+
 [[Windows Setup]]
 
 [[Ubuntu Setup]]
