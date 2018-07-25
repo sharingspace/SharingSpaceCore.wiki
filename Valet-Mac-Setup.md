@@ -1,6 +1,6 @@
 ## Clone the git repo
 
-git clone https://github.com/anyshare/anyshare-core ~/sites/anyshare.dev
+git clone https://github.com/anyshare/anyshare-core ~/sites/anyshare.test
 
 ## Pre-requisisites
 
