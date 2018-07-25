@@ -1,5 +1,3 @@
-# Installing valet
-
 ## Clone the git repo
 
 git clone https://github.com/anyshare/anyshare-core ~/sites/anyshare.dev
@@ -36,12 +34,18 @@ cd ~/sites/
 valet park
 valet secure anyshare.dev
 
+## Setup config files
+
+The files you will need to  edit are .env and config/database.php 
+
+
 ## Install MySQL
 I used version 5.7. See https://dev.mysql.com/doc/refman/5.7/en/osx-installation-pkg.html for installing.
 
 Note when installing MYSQL you will be given a temporary password. You need to note this down. If you don't you will have to re-install MySQL.
 
-After MySQL you will need to create a MySQL database. I use Querious but there are free versions such as MySQL workbench 
+After MySQL you will need to create a MySQL database. I use Querious but there are free versions such as [MYSQL Workbench](https://www.mysql.com/products/workbench/)
+
 
 
 ## Troubleshooting
