@@ -46,6 +46,25 @@ Note when installing MYSQL you will be given a temporary password. You need to n
 
 After MySQL you will need to create a MySQL database. I use Querious but there are free versions such as [MYSQL Workbench](https://www.mysql.com/products/workbench/)
 
+You need to be able to create an empty database of the same name that you have in your .env file. In my .env file I have the following:
+
+DB_HOST=localhost
+DB_DATABASE=valet
+DB_USERNAME=root
+DB_PASSWORD=
+
+hence I need a db called valet. The first time you run up Querious or Workbench it will ask you for the password you noted down and to choose a new one. As this is only used for local testing I selected to have an empty password, ie no password.
+
+Once you have access create a db that matches what you have in your .env file. Once saved, from the command line, return to the anyshare.test and run all the database migrations. This will set up the all the tables and fields etc.
+
+php artisan migrate
+
+Next seed these tables with dummy values via
+
+php artisan db:seed
+
+
+
 
 
 ## Troubleshooting
