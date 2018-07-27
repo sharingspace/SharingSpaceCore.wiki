@@ -69,6 +69,8 @@ php artisan db:seed
 
 ## Troubleshooting
 
+### Installing
+
 When installing, if you get "  Unable to determine linked PHP." try: 
 
 brew link php@7.1 --force --overwrite   #try this and use your php version here, then...
@@ -81,14 +83,21 @@ brew tap homebrew/homebrew-php
 
 brew install php71
 
-
 ... then....
-
 
 brew link php@7.1 --force --overwrite #copy paste this exact command, then...
 
 valet install
 
+### Running
+When you try and load anyshare.test you get the message "It works" (Firefox), or "Site can't be reached" (Chrome).
+
+"It works!" will always be a message from Apache. Apache has to be turned off for Laravel Valet to work, so run:
+
+sudo apachectl stop
+valet restart
+
+(See: [It Works](https://stackoverflow.com/questions/39708139/laravel-valet-it-works/42966525))
 
 ## More info can be found at:
 https://laravel.com/docs/5.6/valet
