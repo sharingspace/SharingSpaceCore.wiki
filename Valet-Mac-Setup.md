@@ -95,6 +95,7 @@ When you try and load anyshare.test you get the message "It works" (Firefox), or
 "It works!" will always be a message from Apache. Apache has to be turned off for Laravel Valet to work, so run:
 
 sudo apachectl stop
+
 valet restart
 
 (See: [It Works](https://stackoverflow.com/questions/39708139/laravel-valet-it-works/42966525))
