@@ -28,6 +28,7 @@ export PATH="$PATH:$HOME/.composer/vendor/bin"
  ## Install Valet
 
 composer global require laravel/valet
+
 valet install
 
 cd ~/sites/
