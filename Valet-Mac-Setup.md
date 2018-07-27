@@ -98,6 +98,14 @@ sudo apachectl stop
 
 valet restart
 
+
+Alternatively you have to use a port other than 80:
+valet port 8888
+
+and then access anyshare pages via:
+
+anyshare.test:8888
+
 (See: [It Works](https://stackoverflow.com/questions/39708139/laravel-valet-it-works/42966525))
 
 ## More info can be found at:
