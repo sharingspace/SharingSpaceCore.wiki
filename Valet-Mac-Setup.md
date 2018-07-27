@@ -100,6 +100,7 @@ valet restart
 
 
 Alternatively you have to use a port other than 80:
+
 valet port 8888
 
 and then access anyshare pages via:
