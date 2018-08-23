@@ -2,6 +2,8 @@
 
 git clone https://github.com/anyshare/anyshare-core ~/sites/anyshare.test
 
+Note: you may be asked to download X-Code if you haven't already installed it.
+
 ## Pre-requisisites
 
 Pre-requisisites for Valet are PHP 7, Homebrew, Composer and MySQL
