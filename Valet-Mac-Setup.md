@@ -26,7 +26,9 @@ brew install homebrew/php/php70
 curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 
 Note. On High Sierra I had to create the bin folder:
+
 sudo mkdir -p /usr/local/bin 
+
 
  ## Install Valet
 
