@@ -1,3 +1,7 @@
+## Setup a GitHub account and get added to Repo
+
+Well you've already done that otherwise you couldn't read this
+
 ## Clone the git repo
 
 git clone https://github.com/anyshare/anyshare-core ~/sites/anyshare.test
