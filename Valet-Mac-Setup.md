@@ -12,17 +12,16 @@ Note: you may be asked to download X-Code if you haven't already installed it.
 
 Pre-requisisites for Valet are PHP 7, Homebrew, Composer and MySQL
 
-
-## Install Homebrew
-
-curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
-
 ## Install PHP 7
 
 You’ll need at lest PHP 7 and you can check by running 
 php -v
 
 brew install homebrew/php/php70
+
+## Install Homebrew
+
+curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 
 ## Install Composer
 
