@@ -17,13 +17,17 @@ Pre-requisisites for Valet are PHP 7, Homebrew, Composer and MySQL
 You’ll need at lest PHP 7 and you can check by running 
 php -v
 
-brew install homebrew/php/php70
-
 ## Install Homebrew
 
-curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
+brew install homebrew/php/php70
 
 ## Install Composer
+curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
+
+Note. On High Sierra I had to create the bin folder:
+sudo mkdir -p /usr/local/bin 
+
+
 
 See https://getcomposer.org/doc/00-intro.md#globally
 
