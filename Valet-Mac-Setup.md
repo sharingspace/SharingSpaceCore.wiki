@@ -25,6 +25,10 @@ brew install homebrew/php/php70
 
 curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 
+and add it to your $PATH
+
+export PATH=$PATH:~/.composer/vendor/bin
+
 Note. On High Sierra I had to create the bin folder:
 
 sudo mkdir -p /usr/local/bin 
