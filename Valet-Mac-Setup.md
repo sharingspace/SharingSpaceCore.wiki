@@ -31,8 +31,6 @@ sudo mkdir -p /usr/local/bin
 
 ## Install Valet
 
- ## Install Valet
-
 composer global require laravel/valet
 
 valet install
