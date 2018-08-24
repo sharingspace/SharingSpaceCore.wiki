@@ -29,6 +29,7 @@ Note. On High Sierra I had to create the bin folder:
 
 sudo mkdir -p /usr/local/bin 
 
+## Install Valet
 
  ## Install Valet
 
