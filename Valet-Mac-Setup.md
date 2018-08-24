@@ -27,13 +27,6 @@ curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/loca
 Note. On High Sierra I had to create the bin folder:
 sudo mkdir -p /usr/local/bin 
 
-
-
-See https://getcomposer.org/doc/00-intro.md#globally
-
-then add composer binary to your PATH
-export PATH="$PATH:$HOME/.composer/vendor/bin" 
-
  ## Install Valet
 
 composer global require laravel/valet
