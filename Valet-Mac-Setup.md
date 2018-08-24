@@ -10,14 +10,16 @@ Note: you may be asked to download X-Code if you haven't already installed it.
 
 ## Pre-requisisites
 
-Pre-requisisites for Valet are PHP 7, Homebrew, Composer and MySQL
+Pre-requisisites for Valet are Homebrew, PHP 7, Composer and MySQL
+
+## Install Homebrew
+
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 ## Install PHP 7
 
 You’ll need at lest PHP 7 and you can check by running 
 php -v
-
-## Install Homebrew
 
 brew install homebrew/php/php70
 
