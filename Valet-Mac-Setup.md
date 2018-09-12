@@ -49,10 +49,6 @@ composer global require laravel/valet
 
 valet install
 
-cd ~/sites/
-valet park
-valet secure anyshare
-
 
 ## Install MySQL
 I used version 5.7. See https://dev.mysql.com/doc/refman/5.7/en/osx-installation-pkg.html for installing.
@@ -65,29 +61,34 @@ _If you lose this password, please consult the section How to Reset the Root Pas
 
 After MySQL you will need to create a MySQL database. I use Querious but there are free versions such as [MYSQL Workbench](https://www.mysql.com/products/workbench/) and for now I would recommend the later.
 
-After downloading and installing MYSQL Workbench, run it up and go to the "Database" tab and from there go to "Manage Server Connections". 
+Note.The first time you run up MYSQL Workbench you will be asked to change your password and you must enter the password you previously saved. Change the password to secret 
 
-Note. At some part of this stage you will be asked to change your password and you must enter the password you previously saved. Change the password to secret 
+After downloading and installing MYSQL Workbench, run it up and go to the "Database" tab and from there go to "Manage Server Connections". 
 
 Enter the following:
 Connection name: Anyshare
 Hostname: 127.0.0.1
+Password: secret
 
-You need to be able to create an empty database of the same name that you have in your .env file. In my .env file I have the following:
+Save this new connection.
 
-DB_HOST=localhost
-DB_DATABASE=valet
-DB_USERNAME=root
-DB_PASSWORD=
+## Run the Database Migrations
 
-hence I need a db called valet. The first time you run up Querious or Workbench it will ask you for the password you noted down and to choose a new one. As this is only used for local testing I selected to have an empty password, ie no password.
+From the anyshare folder run the command:
 
-Once you have access create a db that matches what you have in your .env file. Once saved, from the command line, return to the anyshare.test and run all the database migrations. This will set up the all the tables and fields etc.
+php artisan migrate:refresh 
 
+This will make sure that all the migrations are run and you should be able to go back now to MYSQL Workbench, open up the anyshare connection and be able to view the various anyshare tables, such as communities, entries, users etc. 
+
+Now you need to populate the database with dummy data by running:
+
+php artisan db:seed
+
+We could do better at this but if you go into the user or communities table now you should see data.
 
 ## Setup config files
 
-The files you will need to  edit are .env and config/database.php 
+The files you will need to  edit are aanyshare/.env and anyshare/config/database.php 
 
 I believe the important bits of the .env file should look like this. 
 
@@ -104,16 +105,51 @@ DB_USERNAME=root
 DB_PASSWORD='secret'
 DB_PORT=33060
 
-Note the .env file is a hidden file and it lives within the anyshare folder you just installed.
+Note the .env file is a hidden file.
 
-php artisan migrate
+database.php
 
-Next seed these tables with dummy values via
+The import sections of this file are:
 
-php artisan db:seed
+   /*
+    |--------------------------------------------------------------------------
+    | Default Database Connection Name
+    |--------------------------------------------------------------------------
+    |
+    | Here you may specify which of the database connections below you wish
+    | to use as your default connection for all database work. Of course
+    | you may use many connections at once using the Database library.
+    |
+    */
+
+    'default' => env('DB_CONNECTION', 'mysql'),
+and
+
+        'mysql' => [
+            'driver'    => 'mysql',
+            'host'      => env('DB_HOST', '127.0.0.1'),
+            'database'  => env('DB_DATABASE', 'anyshare'),
+            'username'  => env('DB_USERNAME', 'root'),
+            'password'  => env('DB_PASSWORD', 'secret'),
+            'charset'   => 'utf8',
+            'collation' => 'utf8_unicode_ci',
+            'prefix'    => '',
+            'strict'    => false,
+        ],
 
 
 
+## Running up Valet
+
+In the sites folder run the following commands:
+
+valet park
+valet secure anyshare
+valet start
+
+After valet has started you should be able to go to a browser and enter:
+
+https://anyshare.test
 
 
 ## Troubleshooting
