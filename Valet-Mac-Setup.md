@@ -4,7 +4,11 @@ Well you've already done that otherwise you couldn't read this
 
 ## Clone the git repo
 
-git clone https://github.com/anyshare/anyshare-core ~/sites/anyshare.test
+We are going to clone the repo into a folder in your user directory called anyshare
+
+Please keep all the names I choose for now, otherwise these instructions may not work. You can always change things later.
+
+git clone https://github.com/anyshare/anyshare-core ~/sites/anyshare
 
 Note: you may be asked to download X-Code if you haven't already installed it.
 
@@ -20,6 +24,8 @@ Pre-requisisites for Valet are Homebrew, PHP 7, Composer and MySQL
 
 You’ll need at lest PHP 7 and you can check by running 
 php -v
+
+If you are running High Sierra then I believe you will have PHP 7
 
 brew install homebrew/php/php70
 
@@ -45,17 +51,17 @@ valet install
 
 cd ~/sites/
 valet park
-valet secure anyshare.dev
-
-## Setup config files
-
-The files you will need to  edit are .env and config/database.php 
+valet secure anyshare
 
 
 ## Install MySQL
 I used version 5.7. See https://dev.mysql.com/doc/refman/5.7/en/osx-installation-pkg.html for installing.
 
-Note when installing MYSQL you will be given a temporary password. You need to note this down. If you don't you will have to re-install MySQL.
+Note when installing MYSQL you will be given a temporary password. You need to note this down. If you don't you will have to re-install MySQL. The tempoary password will be displayed similar to:
+
+_"2018-07-01T17:43:07.760824Z 1 [Note] A temporary password is generated for root@localhost: Ey(+PqO&N3XX_
+
+_If you lose this password, please consult the section How to Reset the Root Password in the MySQL reference manual."_
 
 After MySQL you will need to create a MySQL database. I use Querious but there are free versions such as [MYSQL Workbench](https://www.mysql.com/products/workbench/)
 
@@ -69,6 +75,12 @@ DB_PASSWORD=
 hence I need a db called valet. The first time you run up Querious or Workbench it will ask you for the password you noted down and to choose a new one. As this is only used for local testing I selected to have an empty password, ie no password.
 
 Once you have access create a db that matches what you have in your .env file. Once saved, from the command line, return to the anyshare.test and run all the database migrations. This will set up the all the tables and fields etc.
+
+
+## Setup config files
+
+The files you will need to  edit are .env and config/database.php 
+
 
 php artisan migrate
 
