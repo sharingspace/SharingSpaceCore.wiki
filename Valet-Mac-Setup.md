@@ -92,12 +92,13 @@ The files you will need to  edit are aanyshare/.env and anyshare/config/database
 
 I believe the important bits of the .env file should look like this. 
 
-APP_ENV=local
-APP_DEBUG=true
-APP_KEY=6SQE8Ux3CGJnQ0U4pugTAtTlRMwThLzl
-APP_DOMAIN=anyshare.test
-APP_COOKIE_DOMAIN=.anyshare.test
-APP_URL=https://anyshare.test
+
+   APP_ENV=local
+   APP_DEBUG=true
+   APP_KEY=6SQE8Ux3CGJnQ0U4pugTAtTlRMwThLzl
+   APP_DOMAIN=anyshare.test
+   APP_COOKIE_DOMAIN=.anyshare.test
+   APP_URL=https://anyshare.test
 
 DB_HOST=127.0.0.1
 DB_DATABASE=anyshare
