@@ -66,8 +66,11 @@ Note.The first time you run up MYSQL Workbench you will be asked to change your 
 After downloading and installing MYSQL Workbench, run it up and go to the "Database" tab and from there go to "Manage Server Connections". 
 
 Enter the following:
+
 Connection name: Anyshare
+
 Hostname: 127.0.0.1
+
 Password: secret
 
 Save this new connection.
@@ -93,17 +96,26 @@ The files you will need to  edit are aanyshare/.env and anyshare/config/database
 I believe the important bits of the .env file should look like this. 
 
 
-   APP_ENV=local
-   APP_DEBUG=true
-   APP_KEY=6SQE8Ux3CGJnQ0U4pugTAtTlRMwThLzl
-   APP_DOMAIN=anyshare.test
-   APP_COOKIE_DOMAIN=.anyshare.test
-   APP_URL=https://anyshare.test
+APP_ENV=local
+
+APP_DEBUG=true
+
+APP_KEY=6SQE8Ux3CGJnQ0U4pugTAtTlRMwThLzl
+
+APP_DOMAIN=anyshare.test
+
+APP_COOKIE_DOMAIN=.anyshare.test
+
+APP_URL=https://anyshare.test
 
 DB_HOST=127.0.0.1
+
 DB_DATABASE=anyshare
+
 DB_USERNAME=root
+
 DB_PASSWORD='secret'
+
 DB_PORT=33060
 
 Note the .env file is a hidden file.
@@ -145,7 +157,9 @@ and
 In the sites folder run the following commands:
 
 valet park
+
 valet secure anyshare
+
 valet start
 
 After valet has started you should be able to go to a browser and enter:
