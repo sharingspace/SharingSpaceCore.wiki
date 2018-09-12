@@ -63,7 +63,15 @@ _"2018-07-01T17:43:07.760824Z 1 [Note] A temporary password is generated for roo
 
 _If you lose this password, please consult the section How to Reset the Root Password in the MySQL reference manual."_
 
-After MySQL you will need to create a MySQL database. I use Querious but there are free versions such as [MYSQL Workbench](https://www.mysql.com/products/workbench/)
+After MySQL you will need to create a MySQL database. I use Querious but there are free versions such as [MYSQL Workbench](https://www.mysql.com/products/workbench/) and for now I would recommend the later.
+
+After downloading and installing MYSQL Workbench, run it up and go to the "Database" tab and from there go to "Manage Server Connections". 
+
+Note. At some part of this stage you will be asked to change your password and you must enter the password you previously saved. Change the password to secret 
+
+Enter the following:
+Connection name: Anyshare
+Hostname: 127.0.0.1
 
 You need to be able to create an empty database of the same name that you have in your .env file. In my .env file I have the following:
 
@@ -81,6 +89,22 @@ Once you have access create a db that matches what you have in your .env file. O
 
 The files you will need to  edit are .env and config/database.php 
 
+I believe the important bits of the .env file should look like this. 
+
+APP_ENV=local
+APP_DEBUG=true
+APP_KEY=6SQE8Ux3CGJnQ0U4pugTAtTlRMwThLzl
+APP_DOMAIN=anyshare.test
+APP_COOKIE_DOMAIN=.anyshare.test
+APP_URL=https://anyshare.test
+
+DB_HOST=127.0.0.1
+DB_DATABASE=anyshare
+DB_USERNAME=root
+DB_PASSWORD='secret'
+DB_PORT=33060
+
+Note the .env file is a hidden file and it lives within the anyshare folder you just installed.
 
 php artisan migrate
 
