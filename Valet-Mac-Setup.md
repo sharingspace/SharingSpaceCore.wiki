@@ -70,6 +70,7 @@ Enter the following:
 Connection name: Anyshare
 
 Hostname: 127.0.0.1
+
 Password: secret
 
 Save this new connection.
