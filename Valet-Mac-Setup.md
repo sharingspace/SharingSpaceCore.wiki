@@ -37,7 +37,11 @@ and add this line to your ~/.bash_profile file:
 
 export PATH=$PATH:~/.composer/vendor/bin
 
-Create ~/.bash_profile: if it does not exists.
+Create ~/.bash_profile: if it does not exists via:
+
+cd ~
+
+sudo nano .bash_profile
 
 Note. On High Sierra I had to create the bin folder:
 
